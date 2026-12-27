@@ -4,7 +4,7 @@ PLUGIN_PLAYMPG
 	EN	Play MPG
 
 PLUGIN_PLAYMPG_DESC
-	EN	Play the audio of MPEG program stream files, with tags read by ffprobe like PlayAVI, the Discogs release id as album id and scanner-safe registration
+	EN	Add support for MPEG program stream (MPG) files
 
 MPG
 	EN	MPEG program stream (.mpg, .mpeg, .mpe, .vob, .m2p)
